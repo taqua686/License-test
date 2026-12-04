@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Translation Skills</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        div {
+            background-color: white;
+            margin: 20px;
+            padding: 15px;
+        }
+
+        h2 {
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <div>
+        <h2>About Me</h2>
+        <p>Hello! My name is taqua zerrougui.</p>
+        <p>I am interested in languages and translation.</p>
+    </div>
+
+<div>
+    <h2>i like reading Book</h2>
+
+    <img src="book.jpg" alt="tree"
+         width="200">
+
+</div>
+
+    <div>
+        <h2>My Languages</h2>
+        <p>Arabic</p>
+        <p>English</p>
+        <p>French</p>
+        <p>German</p>
+    </div>
+
+    <div>
+        <h2>My Skills</h2>
+        <p>Translation from English to Arabic.</p>
+        <p>Translation from French to Arabic.</p>
+        <p>Learning new vocabulary.</p>
+    </div>
+
+    <div>
+        <h2>My Hobbies</h2>
+        <p>Reading</p>
+        <p>Learning languages</p>
+        <p>Discovering new cultures</p>
+    </div>
+
+</body>
+</html>
